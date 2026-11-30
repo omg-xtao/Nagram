@@ -415,10 +415,10 @@
     <string name="AdminActionsOnMentionLongPress">长按用户名显示管理操作</string>
     <string name="DeleteMessagesWhenRemovingMembers">移除成员时可删除其消息</string>
     <string name="BanOrDeleteMessages">封禁或删除消息</string>
-    <string name="StickerShape">貼圖形状</string>
+    <string name="StickerShape">贴纸形状</string>
     <string name="StickerShapeRounded">圆角</string>
-    <string name="StickerShapeRoundedMsg">留言</string>
-    <string name="ActionBar">操作栏</string>
+    <string name="StickerShapeRoundedMsg">消息</string>
+    <string name="ActionBar">顶栏</string>
     <string name="UserRestrictedBy">由 %1$s 限制</string>
     <string name="ChannelBottomButton">频道底栏按钮</string>
     <string name="HideChannelGiftButton">隐藏频道礼物按钮</string>
